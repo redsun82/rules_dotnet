@@ -123,7 +123,7 @@ def _process_group_with_tfm(groups, group_name, file):
         return
 
     # If the folder is empty we do nothing
-    if file.endswith(tfm) or file.endswith(tfm + "/"):
+    if file.find("/", tfm_end + 1) != -1:
         return
 
     group = groups[group_name]
