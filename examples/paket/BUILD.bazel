@@ -12,6 +12,7 @@ fsharp_binary(
         "@paket.main//argu",
         "@paket.main//fsharp.core",
         "@paket.main//fsharp.data",
+        "@paket.main//microsoft.testplatform.testhost",
     ],
 )
 
